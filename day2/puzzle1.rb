@@ -5,8 +5,6 @@ abort("File not found: #{input_path}") unless File.exist?(input_path)
 input = File.read(input_path).lines.map(&:chomp)
 
 program = input[0].split('')
-print(program)
-print("\n")
 pattern = ['r', 'o', 'y', 'g', 'b', 'v']
 
 robot_distance = 0
